@@ -96,3 +96,5 @@ body.host .answer-btn.answer-key .text::after{content:" ✔";color:#19e37a}
 .cam2.small{left:951px;top:450px;width:328px;height:188px;padding:4px}
 .cam2.big{left:775px;top:80px;width:680px;height:386px;padding:4px}
 #stage.bigcam .brand{display:none}
+input{user-select:text;-webkit-user-select:text}
+#pass{text-transform:none;letter-spacing:1px}

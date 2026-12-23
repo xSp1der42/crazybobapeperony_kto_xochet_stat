@@ -46,8 +46,10 @@
 
 <div class="screen" id="menu"><div class="card">
  <h2>Кто хочет стать миллионером?</h2>
- <button class="ui main" id="create">Я ведущий: создать комнату</button>
- <input id="code" type="password" maxlength="5" placeholder="КОД" autocomplete="off">
+ <input id="pass" type="password" placeholder="Пароль ведущего" autocomplete="new-password" hidden>
+ <button class="ui main" id="create">Я ведущий: новая игра</button>
+ <button class="ui" id="resume" hidden>Я ведущий: продолжить прошлую</button>
+ <input id="code" type="password" inputmode="numeric" placeholder="КОД ИЗ 6 ЦИФР" autocomplete="new-password">
  <button class="ui" id="join">Я игрок: войти по коду</button>
  <p class="note" id="status"></p>
 </div></div>
@@ -63,6 +65,7 @@
   <button class="ui" id="restart">Заново</button>
  </div>
  <div>
+  <button class="ui" id="newcode">Новый код</button>
   <button class="ui" id="showcode">Показать код</button>
   <button class="ui" id="camera">Место под мою камеру: выкл</button>
   <select id="campos"><option value="small">Под названием</option><option value="big">Вместо эмблемы</option></select>

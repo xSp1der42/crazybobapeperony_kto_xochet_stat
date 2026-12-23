@@ -6,3 +6,6 @@ services:
     region: frankfurt
     buildCommand: npm install
     startCommand: npm start
+    envVars:
+      - key: HOST_PASSWORD
+        sync: false
