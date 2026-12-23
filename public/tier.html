@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Тир-лист героев Dota 2</title><link rel="stylesheet" href="extra.css"></head>
+<body>
+<div id="stage">
+ <div id="board"><div id="rows"></div><div id="pool"></div></div>
+ <div class="cam" style="top:40px">Камера стримера</div>
+ <div class="cam" style="top:284px">Камера ведущего</div>
+ <div id="title"></div>
+</div>
+<div id="menu">
+ <h2>Тир-лист героев Dota 2</h2>
+ <input id="pass" type="password" placeholder="Пароль ведущего" autocomplete="new-password" hidden>
+ <button id="create" class="main">Я ведущий: новая игра</button>
+ <button id="resume" hidden>Я ведущий: продолжить прошлую</button>
+ <input id="code" type="password" inputmode="numeric" placeholder="Код из 6 цифр" autocomplete="new-password">
+ <p id="status"></p>
+</div>
+<div id="dock" hidden>
+ <div id="msg"></div>
+ <div><b id="info"></b><button id="link">Ссылка для игрока</button><button id="copycode">Скопировать код</button><button id="showcode">Показать код</button><button id="newcode">Новый код</button><button id="live">Показ игроку: выкл</button></div>
+ <div><button id="undo">Отменить</button><button id="reset">Очистить</button><span>Герой → строка. Клик по нижнему полю вернёт героя.</span></div>
+</div>
+<script src="heroes.js"></script><script src="common.js"></script><script src="tier.js"></script>
+</body></html>

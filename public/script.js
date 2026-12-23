@@ -97,6 +97,7 @@ function connect(hello,onMessage){
 }
 let hostData=null;
 function createRoom(resume){
+ if(location.protocol==='file:')return status('Это файл с диска. Миллионер работает на Render или через npm start (localhost:3000).');
  const password=$('pass').value||store(PASS)||'';
  if(!password){$('pass').hidden=false;$('pass').focus();return status('Введите пароль ведущего и нажмите кнопку ещё раз')}
  status('Подключаюсь… (сервер может просыпаться около минуты)');

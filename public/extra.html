@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dota 2: тир-лист и угадайка</title><link rel="stylesheet" href="extra.css"></head>
+<body>
+<div id="stage">
+ <div id="tier"><div id="rows"></div><div id="pool"></div></div>
+ <div id="guess" hidden><div id="frame"><img id="art" alt=""><b id="wait"></b></div><div id="answers"></div></div>
+ <div class="cam" style="top:40px">Камера стримера</div>
+ <div class="cam" style="top:284px">Камера ведущего</div>
+ <div id="title"></div>
+</div>
+<div id="menu">
+ <h2>Тир-лист и угадайка</h2>
+ <input id="pass" type="password" placeholder="Пароль ведущего">
+ <button id="create">Я ведущий</button>
+ <input id="code" type="password" inputmode="numeric" placeholder="Код из 6 цифр" autocomplete="new-password">
+ <p id="status"></p>
+</div>
+<div id="dock" hidden>
+ <div><b id="info"></b><button id="copycode">Скопировать код</button><button id="live">Показ игроку: выкл</button><button id="mTier">Тир-лист</button><button id="mGuess">Угадайка</button></div>
+ <div class="t"><button id="undo">Отменить</button><button id="reset">Очистить тир-лист</button><span>Клик по герою, затем по строке. Клик по нижнему полю вернёт героя.</span></div>
+ <div class="g" hidden><label>Добавить картинки <input id="files" type="file" accept="image/*" multiple></label><select id="hero"></select><button id="prev">←</button><button id="next">→</button><button id="reveal">Вскрыть</button><button id="del">Удалить картинку</button><button id="clear">Удалить все</button></div>
+</div>
+<script src="heroes.js"></script><script src="extra.js"></script>
+</body></html>

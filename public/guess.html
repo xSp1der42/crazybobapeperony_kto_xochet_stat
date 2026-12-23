@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Угадайка</title><link rel="stylesheet" href="extra.css"></head>
+<body>
+<div id="stage">
+ <div id="board"><div id="frame"><img id="art" alt="" hidden><b id="wait"></b></div><div id="answers"></div></div>
+ <div class="cam" style="top:40px">Камера стримера</div>
+ <div class="cam" style="top:284px">Камера ведущего</div>
+ <div id="title"></div>
+</div>
+<div id="menu">
+ <h2>Угадайка</h2>
+ <input id="pass" type="password" placeholder="Пароль ведущего" autocomplete="new-password" hidden>
+ <button id="create" class="main">Я ведущий: новая игра</button>
+ <button id="resume" hidden>Я ведущий: продолжить прошлую</button>
+ <input id="code" type="password" inputmode="numeric" placeholder="Код из 6 цифр" autocomplete="new-password">
+ <p id="status"></p>
+</div>
+<div id="dock" hidden>
+ <div id="msg"></div>
+ <div><b id="info"></b><button id="link">Ссылка для игрока</button><button id="copycode">Скопировать код</button><button id="showcode">Показать код</button><button id="newcode">Новый код</button><button id="live">Показ игроку: выкл</button></div>
+ <div><button id="edit">⚙ Настроить</button><button id="prev">←</button><button id="next">→</button><button id="reveal">Вскрыть</button><button id="retry">Сбросить ответ</button></div>
+</div>
+<div id="editor" hidden>
+ <div class="bar"><button id="close">✔ Готово</button><label>Добавить картинки<input id="files" type="file" accept="image/*" multiple hidden></label>
+ <input id="gtitle" placeholder="Название игры"><label><input id="showscore" type="checkbox"> показывать счёт</label>
+ <button id="export">Сохранить в файл</button><label>Загрузить из файла<input id="import" type="file" accept=".json" hidden></label><button id="clear">Удалить все</button></div>
+ <div id="list"></div><datalist id="heroes"></datalist>
+</div>
+<script src="heroes.js"></script><script src="common.js"></script><script src="guess.js"></script>
+</body></html>
